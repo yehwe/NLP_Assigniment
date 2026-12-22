@@ -79,7 +79,6 @@ The notebook contains the data preparation, model training, prediction, and eval
 
 4. Data Source and Provenance
 
-Primary dataset
 
 Dataset name: MasakhaNER
 Language configuration: Amharic (amh)
